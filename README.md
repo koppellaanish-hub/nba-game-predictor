@@ -39,4 +39,3 @@ injuries, trades, or anything after April 2025.
 ## Credits
 
 - Game data: built from [shufinskiy/nba_data](https://github.com/shufinskiy/nba_data)
-- The first version of the code was written with help from Claude (AI)
